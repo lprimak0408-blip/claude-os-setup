@@ -1,0 +1,17 @@
+# Private or live state (never commit)
+notion-watch/state.json
+notion-watch/*.bak*
+*.log
+tools/.mcp-cache
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Worker scratch area (briefs, outbox)
+worker1/
+
+# Secrets and build output
+.setup-key
+.dev.vars
+.env*
+.wrangler/
+node_modules/
